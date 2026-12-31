@@ -1,0 +1,17 @@
+# Installed or downloaded
+node_modules/
+build-tools/
+
+# Made by the build
+Web App/app/vendor/
+Web App/dist/
+Windows App/web/
+Windows App/Cash Tracker/
+Android App/app/src/main/assets/public/
+iOS App/App/App/public/
+*.apk
+*.lnk
+
+# Real receipts stay private
+Web App/test/samples/*
+!Web App/test/samples/.gitkeep
