@@ -1,0 +1,33 @@
+{
+  "name": "cash-in-tracker",
+  "version": "1.0.0",
+  "description": "Store tracker for GCash cash in / cash out, with receipt scanning (OCR) that runs on the phone.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node tools/copy-vendor.mjs && node tools/make-icons.mjs",
+    "serve": "node tools/serve.mjs",
+    "serve:lan": "node tools/serve.mjs --lan",
+    "zip": "node tools/make-zip.mjs",
+    "android": "node tools/build-android.mjs",
+    "ios": "cap copy ios",
+    "ios:mac": "cap sync ios && cap open ios",
+    "windows": "node tools/build-windows.mjs",
+    "test": "node tools/test-parse.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/ios": "^9.2.0",
+    "@capacitor/share": "^9.0.2",
+    "@fontsource-variable/nunito": "^5.3.1",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "tesseract.js": "^7.0.0",
+    "tesseract.js-core": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0",
+    "@electron/packager": "^20.3.1"
+  }
+}
