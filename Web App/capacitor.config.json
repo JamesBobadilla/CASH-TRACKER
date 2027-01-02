@@ -1,0 +1,19 @@
+{
+  "appId": "com.cashtracker.app",
+  "appName": "Cash Tracker",
+  "webDir": "app",
+  "backgroundColor": "#f3f7fc",
+  "android": {
+    "path": "../Android App"
+  },
+  "ios": {
+    "path": "../iOS App"
+  },
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "native",
+      "initialViewportFitValueHint": "cover",
+      "style": "DARK"
+    }
+  }
+}
