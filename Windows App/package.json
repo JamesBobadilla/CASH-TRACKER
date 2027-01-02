@@ -1,0 +1,10 @@
+{
+  "name": "cash-tracker",
+  "productName": "Cash Tracker",
+  "version": "1.0.4",
+  "description": "Cash In / Cash Out Tracker for Windows. Works offline; records stay on this computer.",
+  "main": "main.js",
+  "type": "commonjs",
+  "private": true,
+  "electronVersion": "45.7.0"
+}
